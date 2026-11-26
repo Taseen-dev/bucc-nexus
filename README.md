@@ -2,7 +2,7 @@
 
 Official landing page and registration portal for **BUCC NEXUS**, a 48-hour student innovation hackathon organized by the **BRAC University Computer Club (BUCC)**.
 
-🌐 **Website**: [https://prismane1269.github.io/bucc-nexus/](https://prismane1269.github.io/bucc-nexus/)
+🌐 **Website**: [https://taseen-dev.github.io/bucc-nexus/](https://taseen-dev.github.io/bucc-nexus/)
 
 ---
 
